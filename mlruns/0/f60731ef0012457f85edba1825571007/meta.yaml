@@ -1,0 +1,14 @@
+artifact_uri: file:///E:/MLFlow/mlruns/0/f60731ef0012457f85edba1825571007/artifacts
+end_time: null
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: f60731ef0012457f85edba1825571007
+run_name: unequaled-duck-463
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760595829138
+status: 1
+tags: []
+user_id: SKY
