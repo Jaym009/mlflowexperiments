@@ -1,0 +1,14 @@
+artifact_uri: file:///E:/MLFlow/mlruns/0/1ac47facb29a4a35a8e608652d0c8e06/artifacts
+end_time: null
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 1ac47facb29a4a35a8e608652d0c8e06
+run_name: respected-sponge-823
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760334125326
+status: 1
+tags: []
+user_id: SKY
